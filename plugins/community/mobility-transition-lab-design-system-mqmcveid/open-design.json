@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "mobility-transition-lab-design-system-mqmcveid",
+  "title": "Mobility Transition Lab — Design System",
+  "version": "0.1.0",
+  "description": "A reusable Open Design design-system package for **Mobility Transition Lab (MTLAB)**, the independent climate & transport consultancy of Henri Ducasse. Use the files in this project as the design system source for future",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

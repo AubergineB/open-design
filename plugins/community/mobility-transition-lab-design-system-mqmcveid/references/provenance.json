@@ -1,0 +1,40 @@
+{
+  "candidateId": "74365c7b-4036-4f6a-a7d5-7c147458439e",
+  "projectId": "ds-mobilitytransitionlab-design-system",
+  "runId": "c2ab6eab-2d3f-4361-93b5-3b41167ea2c9",
+  "conversationId": "06d8c299-a218-4710-ac89-6d9e24d6d4dc",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1781957619026
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7161,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4478,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 3777,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 10646,
+      "copied": true
+    }
+  ]
+}
